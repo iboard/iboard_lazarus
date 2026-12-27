@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=iboard (Lazarus)
+Comment=Read, write and publish posts on an iboard blog
+Exec=iboard-lazarus
+Icon=accessories-text-editor
+Terminal=false
+Categories=Network;Office;

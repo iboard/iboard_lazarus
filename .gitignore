@@ -1,0 +1,5 @@
+build/
+backup/
+lib/
+*.lps
+*.compiled
