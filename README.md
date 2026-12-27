@@ -82,4 +82,4 @@ Dropping a file on the window uploads it to the selected post; the
 
 ## License
 
-MIT, see `LICENSE`.
+Apache License 2.0, see `LICENSE` and `NOTICE`.

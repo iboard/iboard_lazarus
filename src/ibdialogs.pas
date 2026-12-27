@@ -579,7 +579,7 @@ begin
     Inc(Y, L.Height + 10);
     Line(Tr('Blog'), Blog);
     Line(Tr('Source'), 'github.com/iboard/iboard_lazarus');
-    Line(Tr('License'), 'MIT — © 2026 Andreas Altendorfer');
+    Line(Tr('License'), 'Apache 2.0 — © 2026 Andreas Altendorfer');
     B := TButton.Create(F);
     B.Parent := F;
     B.Caption := Tr('Close');
