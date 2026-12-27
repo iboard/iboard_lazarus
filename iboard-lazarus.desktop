@@ -3,6 +3,6 @@ Type=Application
 Name=iBoard (Lazarus)
 Comment=Read, write and publish posts on an iboard blog
 Exec=iboard-lazarus
-Icon=iboard
+Icon=iboard-lazarus
 Terminal=false
 Categories=Network;Office;

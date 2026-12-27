@@ -12,7 +12,7 @@ and audio in the system player.
 make            # build/iboard-lazarus (lazbuild --ws=qt6)
 make test       # unit tests, no window needed
 make run
-make install    # ~/.local/bin/iboard-lazarus and a .desktop entry
+make install    # ~/.local/bin/iboard-lazarus, a .desktop entry and its icon
 ```
 
 Needs `fpc` ≥ 3.2, `lazbuild` with the Qt6 widgetset (`lazarus-qt6`,

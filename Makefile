@@ -4,6 +4,7 @@
 
 BINDIR ?= $(HOME)/.local/bin
 APPDIR ?= $(HOME)/.local/share/applications
+ICONDIR ?= $(HOME)/.local/share/icons/hicolor/256x256/apps
 LAZBUILD ?= lazbuild
 WIDGETSET ?= qt6
 BIN = build/iboard-lazarus
@@ -38,6 +39,7 @@ install: all
 	install -Dm755 $(BIN) $(BINDIR)/iboard-lazarus
 	sed 's|^Exec=.*|Exec=$(BINDIR)/iboard-lazarus|' iboard-lazarus.desktop > build/iboard-lazarus.desktop
 	install -Dm644 build/iboard-lazarus.desktop $(APPDIR)/iboard-lazarus.desktop
+	install -Dm644 icons/iboard-lazarus.png $(ICONDIR)/iboard-lazarus.png
 
 clean:
 	rm -rf build backup lib
